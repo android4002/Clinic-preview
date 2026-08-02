@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Направления — Клиника Равновесие</title>
+    <meta
+      name="description"
+      content="Каталог медицинских направлений с поиском и понятной навигацией."
+    />
+    <meta name="robots" content="noindex,nofollow" />
+    <link
+      rel="canonical"
+      href="https://clinic-ravnovesie.example/directions.html"
+    />
+    <meta property="og:title" content="Направления — Клиника Равновесие" />
+    <meta
+      property="og:description"
+      content="Направления медицинского центра."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://clinic-ravnovesie.example/directions.html"
+    />
+    <meta
+      property="og:image"
+      content="https://clinic-ravnovesie.example/assets/img/clinic/hero.webp"
+    />
+    <meta name="theme-color" content="#07566a" />
+    <link rel="icon" href="assets/img/clinic/favicon.png" />
+    <link
+      rel="apple-touch-icon"
+      href="assets/img/clinic/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="assets/css/site.css?v=16" />
+    <script defer src="assets/js/data.js"></script>
+    <script defer src="assets/js/site.js?v=4"></script>
+  </head>
+  <body data-page="directions">
+    <header class="site-header" data-site-header></header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="shell">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="index.html">Главная</a><span>/</span
+            ><span>Направления</span>
+          </nav>
+          <h1>Направления</h1>
+          <p>
+            Выберите направление, а администратор поможет с форматом обращения
+            и записью.
+          </p>
+        </div>
+      </section>
+      <section class="section directory-section">
+        <div class="shell directory-layout" data-filter-scope>
+          <div>
+            <div class="filter-bar">
+              <div class="field">
+                <label for="direction-search">Поиск по направлениям</label
+                ><input
+                  id="direction-search"
+                  type="search"
+                  data-filter
+                  placeholder="Например, кардиология"
+                  autocomplete="off"
+                />
+              </div>
+              <p class="filter-status" data-filter-status aria-live="polite">
+                Показаны все направления
+              </p>
+            </div>
+            <div
+              class="directory-list directory-list--major"
+              data-directions="full"
+            ></div>
+          </div>
+          <aside class="choice-guide">
+            <span class="section-number">01</span>
+            <h2>Как выбрать направление</h2>
+            <ol>
+              <li>
+                <strong>Опирайтесь на основной вопрос</strong
+                ><span
+                  >Выберите наиболее близкую тему, специалист поможет выбрать
+                  маршрут на приёме.</span
+                >
+              </li>
+              <li>
+                <strong>Учитывайте возраст</strong
+                ><span
+                  >Для ребёнка начните с педиатрии, если нет иных
+                  указаний.</span
+                >
+              </li>
+              <li>
+                <strong>Не уверены?</strong
+                ><span
+                  >Администратор поможет со стартовой точкой, но не поставит
+                  диагноз.</span
+                >
+              </li>
+            </ol>
+            <a class="button button--secondary" href="appointment.html"
+              >Связаться для записи</a
+            >
+          </aside>
+        </div>
+      </section>
+      <section class="section section--soft">
+        <div class="shell services-editorial__grid">
+          <div class="content-block">
+            <span class="section-number">02</span>
+            <h2>Связанные услуги и цены</h2>
+            <p>
+              Стоимость и состав услуги указываются в официальном прайсе
+              клиники.
+            </p>
+          </div>
+          <div class="directory-list" data-services></div>
+        </div>
+      </section>
+      <section class="dual-cta">
+        <a href="preparation.html"
+          ><strong>Как подготовиться к приёму</strong
+          ><span>Документы и общие рекомендации</span></a
+        ><a href="appointment.html"
+          ><strong>Записаться на приём</strong
+          ><span>Выберите удобный формат связи</span></a
+        >
+      </section>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
+  </body>
+</html>

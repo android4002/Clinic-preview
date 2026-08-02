@@ -1,0 +1,11 @@
+{
+  "name": "Клиника Равновесие",
+  "short_name": "Равновесие",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#07566a",
+  "icons": [
+    { "src": "assets/img/clinic/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

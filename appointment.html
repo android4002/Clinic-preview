@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Запись и связь — Клиника Равновесие</title>
+    <meta
+      name="description"
+      content="Запись на консультацию: выберите направление, удобный способ связи и оставьте контакт."
+    />
+    <meta name="robots" content="noindex,nofollow" />
+    <link
+      rel="canonical"
+      href="https://clinic-ravnovesie.example/appointment.html"
+    />
+    <meta property="og:title" content="Запись и связь — Клиника Равновесие" />
+    <meta
+      property="og:description"
+      content="Запись на приём и связь с администратором."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://clinic-ravnovesie.example/appointment.html"
+    />
+    <meta
+      property="og:image"
+      content="https://clinic-ravnovesie.example/assets/img/clinic/hero.webp"
+    />
+    <meta name="theme-color" content="#07566a" />
+    <link rel="icon" href="assets/img/clinic/favicon.png" />
+    <link
+      rel="apple-touch-icon"
+      href="assets/img/clinic/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="assets/css/site.css?v=14" />
+    <script defer src="assets/js/data.js"></script>
+    <script defer src="assets/js/site.js?v=4"></script>
+  </head>
+  <body data-page="appointment">
+    <header class="site-header" data-site-header></header>
+    <main id="main">
+      <section class="page-hero page-hero--botanical">
+        <div class="shell">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="index.html">Главная</a><span>/</span
+            ><span>Запись и связь</span>
+          </nav>
+          <h1>Запись и связь</h1>
+          <p>Выберите направление, формат связи и оставьте контакт.</p>
+        </div>
+      </section>
+      <section class="appointment-flow" aria-label="Как заполнить форму">
+        <div class="shell appointment-flow__inner">
+          <span>01 Выберите направление</span
+          ><span>02 Укажите формат связи</span><span>03 Оставьте контакт</span>
+        </div>
+      </section>
+      <section class="section appointment-section">
+        <div class="shell form-layout">
+          <form class="demo-form" data-appointment-form novalidate>
+            <span class="section-number">01</span>
+            <h2>Запись на приём</h2>
+            <p class="demo-note">
+              Оставьте контакт — администратор уточнит детали и предложит свободное время.
+            </p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Имя <span aria-hidden="true">*</span></label
+                ><input
+                  type="text"
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  aria-describedby="name-error"
+                  required
+                />
+                <div
+                  class="field-error"
+                  id="name-error"
+                  data-error="name"
+                ></div>
+              </div>
+              <fieldset class="field">
+                <legend>Предпочтительный способ связи</legend>
+                <div class="radio-group">
+                  <label
+                    ><input
+                      type="radio"
+                      name="contactMethod"
+                      value="phone"
+                      checked
+                    />
+                    Телефон</label
+                  ><label
+                    ><input type="radio" name="contactMethod" value="email" />
+                    Email</label
+                  >
+                </div>
+              </fieldset>
+              <div class="field">
+                <label for="contact-value">Телефон</label
+                ><input
+                  type="tel"
+                  id="contact-value"
+                  name="contact"
+                  autocomplete="tel"
+                  aria-describedby="contact-error"
+                  required
+                />
+                <div
+                  class="field-error"
+                  id="contact-error"
+                  data-error="contact"
+                ></div>
+              </div>
+              <div class="field">
+                <label for="direction"
+                  >Направление <span class="sr-only">необязательно</span></label
+                ><select id="direction" name="direction">
+                  <option value="">Помочь выбрать</option>
+                  <option>Терапия</option>
+                  <option>Педиатрия</option>
+                  <option>Кардиология</option>
+                  <option>Неврология</option>
+                  <option>Другое направление</option>
+                </select>
+                <div class="field-error"></div>
+              </div>
+              <div class="field field--full consent-row">
+                <label
+                  ><input
+                    type="checkbox"
+                    name="consent"
+                    aria-describedby="consent-hint consent-error"
+                    required
+                  /><span
+                    >Я ознакомился с
+                    <a href="personal-data-consent.html"
+                      >согласием на обработку персональных данных</a
+                    >. <span aria-hidden="true">*</span></span
+                  ></label
+                ><small id="consent-hint"
+                  >Мы используем контакт только для ответа по вашей заявке.</small
+                >
+                <div
+                  class="field-error"
+                  id="consent-error"
+                  data-error="consent"
+                ></div>
+              </div>
+              <div class="field--full">
+                <p class="form-status" data-form-status aria-live="polite">
+                  Заполните обязательные поля — это займёт меньше минуты.
+                </p>
+                <button class="button" type="submit">
+                  Отправить заявку
+                </button>
+              </div>
+            </div>
+          </form>
+          <aside class="contact-stack">
+            <section class="contact-panel emergency-panel">
+              <h2>Экстренная помощь</h2>
+              <p>При угрозе жизни и здоровью звоните:</p>
+              <strong class="emergency-number">112 или 103</strong>
+              <p>Не ждите ответа администратора в экстренной ситуации.</p>
+            </section>
+          </aside>
+        </div>
+      </section>
+      <section class="appointment-resources">
+        <div class="shell appointment-resources__grid">
+          <article>
+            <span class="resource-icon" aria-hidden="true">＋</span>
+            <h2>Филиалы</h2>
+            <p>Екатеринбург, ул. Малышева, 18. Пн–Пт 08:00–20:00, Сб 09:00–16:00.</p>
+            <a class="text-link" href="contacts.html">Открыть контакты</a>
+          </article>
+          <article>
+            <span class="resource-icon" aria-hidden="true">≡</span>
+            <h2>Подготовка к приёму</h2>
+            <p>Документы, исследования и общие рекомендации.</p>
+            <a class="text-link" href="preparation.html">Открыть материалы</a>
+          </article>
+          <article>
+            <span class="resource-icon" aria-hidden="true">?</span>
+            <h2>Частые вопросы</h2>
+            <p>Как подтвердить, перенести или отменить визит.</p>
+            <a class="text-link" href="faq.html">Все ответы</a>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
+  </body>
+</html>

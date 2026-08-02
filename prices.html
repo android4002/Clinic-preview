@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Цены — Клиника Равновесие</title>
+    <meta
+      name="description"
+      content="Прайс с поиском, составом услуги и датой актуальности."
+    />
+    <meta name="robots" content="noindex,nofollow" />
+    <link
+      rel="canonical"
+      href="https://clinic-ravnovesie.example/prices.html"
+    />
+    <meta property="og:title" content="Цены — Клиника Равновесие" />
+    <meta
+      property="og:description"
+      content="Прайс услуг с составом, стоимостью и датой актуальности."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://clinic-ravnovesie.example/prices.html"
+    />
+    <meta
+      property="og:image"
+      content="https://clinic-ravnovesie.example/assets/img/clinic/hero.webp"
+    />
+    <meta name="theme-color" content="#07566a" />
+    <link rel="icon" href="assets/img/clinic/favicon.png" />
+    <link
+      rel="apple-touch-icon"
+      href="assets/img/clinic/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="assets/css/site.css?v=6" />
+    <script defer src="assets/js/data.js"></script>
+    <script defer src="assets/js/site.js?v=4"></script>
+  </head>
+  <body data-page="prices">
+    <header class="site-header" data-site-header></header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="shell">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="index.html">Главная</a><span>/</span><span>Цены</span>
+          </nav>
+          <h1>Цены</h1>
+          <p>
+            Стоимость основных консультаций. Цены действуют с 1 июля 2026 года.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="shell" data-filter-scope>
+          <div class="filter-bar">
+            <div class="field">
+              <label for="price-search">Найти услугу</label
+              ><input
+                id="price-search"
+                type="search"
+                data-filter
+                placeholder="Название услуги"
+                autocomplete="off"
+              />
+            </div>
+            <p class="filter-status" data-filter-status aria-live="polite">
+              Прайс услуг
+            </p>
+          </div>
+          <div class="directory-list" data-services></div>
+          <p class="demo-note">В стоимость входит консультация специалиста. Исследования и дополнительные процедуры оплачиваются отдельно после согласования.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
+  </body>
+</html>
